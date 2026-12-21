@@ -1,0 +1,67 @@
+# ==============================================================================
+# Secrets, keys, credentials & local configuration
+# ==============================================================================
+svc.txt
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*.secret
+*secret*
+*secrets*
+*credentials*
+*apikey*
+*api_key*
+*token*
+.env
+.env.*
+!.env.example
+local.settings.json
+settings.local.json
+
+# Azure / Entra temporary configs & local state
+.azure/
+entra-*.json
+role-*.json
+sp-*.json
+quota-*.json
+support-ticket*.json
+*.publishsettings
+
+# OpenAI / Cloud CLI state
+.openai/
+.aws/
+.gcloud/
+
+# ==============================================================================
+# Dependencies, build output & archives
+# ==============================================================================
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+out/
+*.zip
+*.tar.gz
+*.tgz
+*.log
+npm-debug.log*
+
+# ==============================================================================
+# OS & editor files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
